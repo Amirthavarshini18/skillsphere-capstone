@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog | SkillSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h2 class="logo">SkillSphere</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html" class="active">Catalog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <h1>Learning Catalog</h1>
+    <p class="muted">Search resources, filter by category, and save your favorites.</p>
+
+    <div class="tools">
+      <input type="text" id="searchInput" placeholder="Search resources..." />
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Frontend">Frontend</option>
+        <option value="Backend">Backend</option>
+        <option value="Design">Design</option>
+        <option value="DevOps">DevOps</option>
+        <option value="Data">Data</option>
+        <option value="Full Stack">Full Stack</option>
+      </select>
+    </div>
+
+    <div id="resourceContainer" class="resource-grid"></div>
+  </main>
+
+  <footer>
+  <p>© 2026 SkillSphere. Built for Web Development Capstone.</p>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/catalog.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | SkillSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h2 class="logo">SkillSphere</h2>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="favorites.html">Favorites</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main class="section">
+    <h1>Learning Dashboard</h1>
+    <p class="muted">Track your learning activity and saved resources.</p>
+
+    <div class="dashboard-grid">
+      <div class="dash-card">
+        <span>📚</span>
+        <h2>9</h2>
+        <p>Total Resources</p>
+      </div>
+
+      <div class="dash-card">
+        <span>❤️</span>
+        <h2 id="favoriteCount">0</h2>
+        <p>Saved Favorites</p>
+      </div>
+
+      <div class="dash-card">
+        <span>🧭</span>
+        <h2>6</h2>
+        <p>Categories</p>
+      </div>
+
+      <div class="dash-card">
+        <span>🚀</span>
+        <h2>65%</h2>
+        <p>Learning Progress</p>
+      </div>
+    </div>
+
+    <section class="progress-box">
+      <h2>Your Progress</h2>
+      <p class="muted">Progress increases as you save more resources.</p>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <p id="progressText" class="progress-text">0% completed</p>
+    </section>
+
+    <section class="recent-box">
+      <h2>Recently Viewed</h2>
+      <p class="muted">Courses you recently opened.</p>
+      <div id="recentlyViewedBox"></div>
+    </section>
+
+    <section class="analytics-section">
+      <div class="chart-card">
+        <h2>Learning Progress</h2>
+        <canvas id="progressChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h2>Category Distribution</h2>
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </section>
+
+    <section class="analytics-section">
+      <div class="goal-card">
+        <h2>Learning Goals</h2>
+
+        <div class="goal">
+          <span>Frontend</span>
+          <progress value="80" max="100"></progress>
+          <p>80%</p>
+        </div>
+
+        <div class="goal">
+          <span>Backend</span>
+          <progress value="60" max="100"></progress>
+          <p>60%</p>
+        </div>
+
+        <div class="goal">
+          <span>DevOps</span>
+          <progress value="45" max="100"></progress>
+          <p>45%</p>
+        </div>
+
+        <div class="goal">
+          <span>Data Analytics</span>
+          <progress value="55" max="100"></progress>
+          <p>55%</p>
+        </div>
+      </div>
+
+      <div class="goal-card">
+        <h2>Achievements</h2>
+
+        <div class="badge-item">🏅 Beginner Explorer</div>
+        <div class="badge-item">⭐ 5 Favorites Saved</div>
+        <div class="badge-item">🔥 7-Day Learning Streak</div>
+        <div class="badge-item">🚀 First Learning Path Completed</div>
+        <div class="badge-item">📚 10 Courses Explored</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SkillSphere. Built for Web Development Capstone.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+
+</body>
+</html>

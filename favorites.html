@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorites | SkillSphere</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h2 class="logo">SkillSphere</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="favorites.html" class="active">Favorites</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <h1>Saved Favorites</h1>
+    <p class="muted">Your saved learning resources appear here.</p>
+
+    <div id="favoritesContainer" class="resource-grid"></div>
+
+    <button class="btn clear-btn" onclick="clearFavorites()">Clear All Favorites</button>
+  </main>
+
+  <footer>
+  <p>© 2026 SkillSphere. Built for Web Development Capstone.</p>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/favorites.js"></script>
+
+</body>
+</html>
